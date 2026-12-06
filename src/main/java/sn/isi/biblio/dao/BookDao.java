@@ -5,6 +5,6 @@ import java.util.List;
 import java.util.Optional;
 import sn.isi.biblio.model.Book;
 
-public interface BookDao extends GenericDao{
+public interface BookDao extends GenericDao <Book, Integer> {
 
 }
