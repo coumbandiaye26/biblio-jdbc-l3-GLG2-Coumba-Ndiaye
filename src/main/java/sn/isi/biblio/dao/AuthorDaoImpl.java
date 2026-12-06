@@ -1,4 +1,4 @@
 package sn.isi.biblio.dao;
 
-public interface AuthorDaoImpl {
+public interface AuthorDaoImpl extends AuthorDao{
 }

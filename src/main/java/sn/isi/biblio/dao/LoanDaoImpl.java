@@ -1,4 +1,4 @@
 package sn.isi.biblio.dao;
 
-public interface LoanDaoImpl {
+public interface LoanDaoImpl extends LoanDao{
 }

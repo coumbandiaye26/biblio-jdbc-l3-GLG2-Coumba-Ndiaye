@@ -1,4 +1,4 @@
 package sn.isi.biblio.dao;
 
-public interface CategoryDaoImpl {
+public interface CategoryDaoImpl extends CategoryDao{
 }

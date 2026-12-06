@@ -1,4 +1,4 @@
 package sn.isi.biblio.dao;
 
-public interface StudentDaoImpl {
+public interface StudentDaoImpl extends StudentDao{
 }
