@@ -6,9 +6,5 @@ import java.util.Optional;
 import sn.isi.biblio.model.Book;
 
 public interface BookDao extends GenericDao{
-    Book save(Book book);
-    Optional<Book> findById(int id);
-    List<Book> findAll();
-    Boolean update(Book book);
-    Boolean delete(int id);
+
 }
